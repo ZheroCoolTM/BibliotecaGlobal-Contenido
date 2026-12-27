@@ -1,30 +1,85 @@
-
 {
   "version": 1,
   "raiz": "Biblioteca",
-  "actualizado": "2026-12-27T00:00:00.000Z",
+  "actualizado": "2026-12-27T19:01:21.198Z",
   "carpetas": [
-    "MUSICA",
-    "MUSICA/ZHERO",
-    "MUSICA/ZHERO/INSPIRACIONAL",
-    "MUSICA/PHASMOPHOBIA",
-    "VIDEOS",
-    "VIDEOS/VIDEOCLIPS",
-    "VIDEOS/PHASMOPHOBIA",
-    "VIDEOS/TUTORIALES",
     "DOCUMENTOS",
-    "DOCUMENTOS/MANUALES",
     "DOCUMENTOS/GUIAS",
+    "DOCUMENTOS/MANUALES",
     "DOCUMENTOS/PROYECTOS",
     "IMAGENES",
     "IMAGENES/PORTADAS",
     "IMAGENES/RECURSOS",
+    "MUSICA",
+    "MUSICA/PHASMOPHOBIA",
+    "MUSICA/ZHERO",
+    "OTROS",
     "PROGRAMAS",
-    "PROGRAMAS/ZYBERSOFT",
     "PROGRAMAS/HERRAMIENTAS",
     "PROGRAMAS/UTILIDADES",
-    "OTROS"
+    "PROGRAMAS/ZYBERSOFT",
+    "VIDEOS",
+    "VIDEOS/PHASMOPHOBIA",
+    "VIDEOS/TUTORIALES",
+    "VIDEOS/VIDEOCLIPS"
   ],
-  "archivos": [],
+  "archivos": [
+    {
+      "ruta": ".gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "DOCUMENTOS/GUIAS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "DOCUMENTOS/MANUALES/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "DOCUMENTOS/PROYECTOS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "IMAGENES/PORTADAS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "IMAGENES/RECURSOS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "MUSICA/PHASMOPHOBIA/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "OTROS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "PROGRAMAS/HERRAMIENTAS/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "PROGRAMAS/UTILIDADES/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "PROGRAMAS/ZYBERSOFT/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "VIDEOS/PHASMOPHOBIA/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "VIDEOS/TUTORIALES/.gitkeep",
+      "tamano": 1
+    },
+    {
+      "ruta": "VIDEOS/VIDEOCLIPS/.gitkeep",
+      "tamano": 1
+    }
+  ],
   "anotaciones": []
 }
