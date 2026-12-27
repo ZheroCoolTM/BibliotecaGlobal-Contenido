@@ -1,0 +1,30 @@
+
+{
+  "version": 1,
+  "raiz": "Biblioteca",
+  "actualizado": "2026-12-27T00:00:00.000Z",
+  "carpetas": [
+    "MUSICA",
+    "MUSICA/ZHERO",
+    "MUSICA/ZHERO/INSPIRACIONAL",
+    "MUSICA/PHASMOPHOBIA",
+    "VIDEOS",
+    "VIDEOS/VIDEOCLIPS",
+    "VIDEOS/PHASMOPHOBIA",
+    "VIDEOS/TUTORIALES",
+    "DOCUMENTOS",
+    "DOCUMENTOS/MANUALES",
+    "DOCUMENTOS/GUIAS",
+    "DOCUMENTOS/PROYECTOS",
+    "IMAGENES",
+    "IMAGENES/PORTADAS",
+    "IMAGENES/RECURSOS",
+    "PROGRAMAS",
+    "PROGRAMAS/ZYBERSOFT",
+    "PROGRAMAS/HERRAMIENTAS",
+    "PROGRAMAS/UTILIDADES",
+    "OTROS"
+  ],
+  "archivos": [],
+  "anotaciones": []
+}
