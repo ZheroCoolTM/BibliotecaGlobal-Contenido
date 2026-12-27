@@ -1,7 +1,7 @@
 {
   "version": 1,
   "raiz": "Biblioteca",
-  "actualizado": "2026-12-27T19:01:33.343Z",
+  "actualizado": "2026-12-27T19:03:08.879Z",
   "carpetas": [
     "DOCUMENTOS",
     "DOCUMENTOS/GUIAS",
@@ -52,6 +52,114 @@
     {
       "ruta": "MUSICA/PHASMOPHOBIA/.gitkeep",
       "tamano": 1
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0000 - Umbral.mp3",
+      "tamano": 11643674
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0001 - Sigo Avanzando.mp3",
+      "tamano": 9672036
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0002 - Mi Ruta, Mi Ley.mp3",
+      "tamano": 7113640
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0003 - Arquitecto del Futuro.mp3",
+      "tamano": 12093487
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0004 - SOMBRAS EN CALMA.mp3",
+      "tamano": 12533195
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0005 - La Voz Del Tiempo.mp3",
+      "tamano": 15090617
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0006 - Romper el Cristal.mp3",
+      "tamano": 20531860
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0007 - Donde Descansa el Tiempo.mp3",
+      "tamano": 20272714
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0008 - NO TODO MERECE UNA REACCIÓN.mp3",
+      "tamano": 13826996
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0009 - NO NACÍ PARA QUEDARME.mp3",
+      "tamano": 14354448
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0010 - Mi Propio Horizonte.mp3",
+      "tamano": 15275556
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0011 - Mientras Estemos Despiertos.mp3",
+      "tamano": 16427725
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0012 - Entre Dos Manos.mp3",
+      "tamano": 16079796
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0013 - Caricias Del Camino.mp3",
+      "tamano": 15901889
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0014 - La Llave Exraviada.mp3",
+      "tamano": 13723514
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0015 - Lo Que Vive En Nosotros.mp3",
+      "tamano": 16939430
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0016 - Siempre Habrá Un Lugar.mp3",
+      "tamano": 19370517
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0017 - Donde Muere La Felicidad.mp3",
+      "tamano": 13615671
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0018 - Compredí.mp3",
+      "tamano": 15715946
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0019 - En Silencio.mp3",
+      "tamano": 14622697
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0020 - NO QUIERO SER INVULNERABLE.mp3",
+      "tamano": 14559800
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0021 - Cuando Llega lo que pedí.mp3",
+      "tamano": 16470512
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0022 - YO YA ENCONTRÉ EL AMOR.mp3",
+      "tamano": 10845465
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0023 - Zhero - Mi Propio Molde.mp3",
+      "tamano": 13367685
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0024 - COMPRESIÓN INFINITA.mp3",
+      "tamano": 12385494
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0025 - Mi Propio Camino.mp3",
+      "tamano": 11085630
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0026 - NO DEFINIRÁ MI CONDICIÓN.mp3",
+      "tamano": 13112427
     },
     {
       "ruta": "OTROS/.gitkeep",
