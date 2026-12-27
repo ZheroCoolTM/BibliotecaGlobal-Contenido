@@ -1,7 +1,7 @@
 {
   "version": 1,
   "raiz": "Biblioteca",
-  "actualizado": "2026-12-27T19:08:11.962Z",
+  "actualizado": "2026-12-27T19:08:28.398Z",
   "carpetas": [
     "DOCUMENTOS",
     "DOCUMENTOS/GUIAS",
@@ -60,6 +60,10 @@
     {
       "ruta": "MUSICA/ZHERO/HITS/0001 - Sigo Avanzando.mp3",
       "tamano": 9672036
+    },
+    {
+      "ruta": "MUSICA/ZHERO/HITS/0002 - Mi Ruta, Mi Ley.mp3",
+      "tamano": 7113640
     },
     {
       "ruta": "MUSICA/ZHERO/HITS/0003 - Arquitecto del Futuro.mp3",
